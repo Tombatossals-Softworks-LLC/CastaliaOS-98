@@ -41,7 +41,7 @@ Winamp‑style Media Player with a live visualizer, a detailed Benchmark Suite,
 Solitaire, a Clock & Calendar, a Character Map, a DOS‑style Console, and more —
 and is extensible through a `.CAPP` add‑on format.
 
-CastaliaOS is created by **Dave Abellan** and **Claudio di Castello** under the
+CastaliaOS is created by **Dave Abellan** under the
 Tombatossals Softworks banner. It is free and open source under the MIT license.
 
 ## Descriptive tags

@@ -14,7 +14,7 @@ applications — built as a disciplined engineering project, not a toy.
 > code, files, icons, sounds, fonts, or branding. It is an original work
 > inspired by the late-1990s desktop idiom. See [LEGAL.md](LEGAL.md).
 
-> **Created by Dave Abellan and Claudio di Castello** — Tombatossals Softworks.
+> **Created by Dave Abellan** — Tombatossals Softworks.
 >
 > **Press & media:** a complete press kit (fact sheet, screenshots, logos,
 > technical details, roadmap, and an animated trailer) lives in

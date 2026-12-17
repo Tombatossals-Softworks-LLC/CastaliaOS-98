@@ -1,7 +1,7 @@
 # Contact & Inquiries
 
 **Studio:** Tombatossals Softworks
-**Creators:** Dave Abellan · Claudio di Castello
+**Creator:** Dave Abellan
 **Project:** CastaliaOS 98 PE — an original retro desktop operating system
 
 ## Reach us
@@ -19,7 +19,7 @@ We're happy to help with:
 
 ## Please credit
 
-> **CastaliaOS 98 PE** by **Dave Abellan** and **Claudio di Castello**
+> **CastaliaOS 98 PE** by **Dave Abellan**
 > (**Tombatossals Softworks**) — tombatossalssoftworks.com
 
 ## Usage terms
