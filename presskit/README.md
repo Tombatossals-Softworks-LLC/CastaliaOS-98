@@ -8,7 +8,7 @@ Written from scratch in C. No Microsoft code, assets, or branding.
 This folder is a complete, ready‑to‑use press kit for magazines, blogs, YouTubers,
 and podcasts (PC Magazine, Hackaday, OSNews, Ars Technica, retro‑computing and
 IT/geek outlets, etc.). Everything here is free to reproduce for editorial
-coverage — please credit **Dave Abellan** and **Claudio di Castello**
+coverage — please credit **Dave Abellan**
 (**Tombatossals Softworks**) and link back to the project.
 
 > **Open the one‑page press page:** [`index.html`](index.html) — a self‑contained
@@ -40,7 +40,7 @@ coverage — please credit **Dave Abellan** and **Claudio di Castello**
 
 - **Title:** CastaliaOS 98 PE ("Powerful Edition")
 - **Developer / Publisher:** Tombatossals Softworks
-- **Creators:** Dave Abellan · Claudio di Castello
+- **Creator:** Dave Abellan
 - **Type:** Original retro desktop environment / hobby operating system
 - **Platforms:** Real DOS (386+), emulators (DOSBox, 86Box, PCem, QEMU), plus a headless host build for CI
 - **Price:** Free — open source (MIT)

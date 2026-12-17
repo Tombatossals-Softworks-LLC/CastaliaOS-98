@@ -3,8 +3,8 @@
 **Developer / Publisher**
 Tombatossals Softworks — independent, developer‑led.
 
-**Creators**
-Dave Abellan and Claudio di Castello.
+**Creator**
+Dave Abellan.
 
 **Release date**
 In development. Public preview available now (v0.1.0, MVP / Phase 1).

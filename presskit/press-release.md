@@ -10,8 +10,8 @@
 with no Microsoft code or branding — brings the golden age of the desktop back to
 real hardware.**
 
-Independent studio **Tombatossals Softworks** — created by **Dave Abellan** and
-**Claudio di Castello** — today released a public preview of
+Independent studio **Tombatossals Softworks** — founded by **Dave Abellan** and
+**Ignacio Pineda** — today released a public preview of
 **CastaliaOS 98 PE** ("Powerful Edition"), an original desktop operating system
 that recreates the look and feel of late‑90s and early‑2000s computing as a
 completely new, legally‑clean system. It runs on genuine 386‑class DOS hardware
@@ -57,6 +57,6 @@ Microsoft code, artwork, or branding.*
 
 ### About Tombatossals Softworks
 Tombatossals Softworks is an independent software studio founded by Dave Abellan
-and Claudio di Castello, building original, lovingly‑engineered software for the
+and Ignacio Pineda, building original, lovingly‑engineered software for the
 joy of it. CastaliaOS is its retro desktop operating system, released free and
 open source under the MIT license.

@@ -384,7 +384,7 @@ static void ab_panel_credits(GfxSurface *s, const CRect *pr, const UiPalette *p)
     gfx_draw_text(s, GFX_FONT_BOLD, x, y, "The Castalia Project", p->text);
     y += lh;
     gfx_draw_text(s, GFX_FONT_SYSTEM, x, y,
-                  "by Dave Abellan & Claudio di Castello", p->accent);
+                  "by Dave Abellan", p->accent);
     y += lh;
     gfx_draw_text(s, GFX_FONT_SYSTEM, x, y,
                   "Tombatossals Softworks  -  Built by hand, layer over layer:",

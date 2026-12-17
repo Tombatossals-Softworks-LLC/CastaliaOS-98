@@ -39,7 +39,7 @@ stack yourself and understand every pixel on the screen.
 
 ## The developers
 
-CastaliaOS is created by **Dave Abellan** and **Claudio di Castello** under the
+CastaliaOS is created by **Dave Abellan** under the
 banner of **Tombatossals Softworks**, an independent studio. It is free and open
 source under the MIT license — a project built for the love of the craft.
 
